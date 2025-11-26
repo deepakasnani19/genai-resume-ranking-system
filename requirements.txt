@@ -1,0 +1,13 @@
+nltk
+rake-nltk
+python-docx
+python-dotenv
+google-genai
+faiss-cpu
+numpy
+langchain
+langchain-community
+langchain-huggingface
+huggingface-hub
+sentence-transformers
+langchain_text_splitters
